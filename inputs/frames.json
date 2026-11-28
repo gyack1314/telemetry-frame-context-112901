@@ -1,0 +1,101 @@
+{
+  "blocks": [
+    {
+      "id": "f0",
+      "type": "checkpoint",
+      "gen": 0,
+      "dictionary": [
+        "temp",
+        "draw"
+      ],
+      "baseline": 32
+    },
+    {
+      "id": "f1",
+      "type": "delta",
+      "gen": 0,
+      "key": 1,
+      "value": {
+        "delta": 5,
+        "requires": "f0"
+      }
+    },
+    {
+      "id": "f2",
+      "type": "delta",
+      "gen": 0,
+      "key": 1,
+      "value": "same",
+      "missing": true
+    },
+    {
+      "id": "f3",
+      "type": "delta",
+      "gen": 0,
+      "key": 1,
+      "value": {
+        "delta": -2,
+        "requires": "f2"
+      }
+    },
+    {
+      "id": "f4",
+      "type": "checkpoint",
+      "gen": 1,
+      "dictionary": [
+        "draw",
+        "temp"
+      ],
+      "baseline": 24
+    },
+    {
+      "id": "f5",
+      "type": "delta",
+      "gen": 1,
+      "key": 0,
+      "value": "unknown"
+    }
+  ],
+  "revision": {
+    "frame": "f1",
+    "delta": 7
+  },
+  "extensions": [
+    {
+      "tag": 3,
+      "affectsDictionary": false
+    },
+    {
+      "tag": 7,
+      "affectsDictionary": true,
+      "opaqueBytes": [
+        128,
+        6,
+        3
+      ]
+    }
+  ],
+  "references": [
+    {
+      "id": "audit-1",
+      "f": "f3",
+      "generation": 0,
+      "version": "old"
+    }
+  ],
+  "alternate": {
+    "restoredBlock": {
+      "id": "f2",
+      "type": "delta",
+      "gen": 0,
+      "key": 1,
+      "value": "same"
+    },
+    "fixedDelta": {
+      "id": "f3",
+      "gen": 0,
+      "key": 1,
+      "delta": -2
+    }
+  }
+}

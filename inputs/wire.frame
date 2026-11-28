@@ -1,0 +1,5 @@
+frame first { id u8; generation u4; baseline i12; dictionary [u8]; }
+frame delta { seq varint; gen u4; key index dictionary; value same | unknown | zigzag; }
+frame extension tag 3 preserve when dictionary unchanged
+checkpoint every at most 4 frames
+limit uplink bytes 24
